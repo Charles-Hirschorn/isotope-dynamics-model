@@ -10,9 +10,6 @@ A Python-based mathematical engine designed to simulate and visualize a three-is
 
 ## Core Dependencies
 Python 3.x
-
-NumPy
-
-SciPy
-
-Matplotlib
+/ NumPy
+/ SciPy
+/ Matplotlib
